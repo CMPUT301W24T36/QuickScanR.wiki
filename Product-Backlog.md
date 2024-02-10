@@ -1,3 +1,5 @@
+Here is the backlog of the product's requirements. For each user story, there is an estimate in size using story points (upper limit of 10 points) and a risk level (low, medium, or high). The user stories that will be released for the half-way checkpoint are marked with a *.
+
 # Organizer
 | User Story       | Description                                                                                                                                                      | Story Points | Risk Level |
 |------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|------------|
