@@ -2,7 +2,7 @@ Here is the backlog of the product's requirements. For each user story, there is
 
 # Organizer
 | User Story       | Description                                                                                                                                                      | Story Points | Risk Level |
-|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|------------|
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|------------|
 | US 01.01.01     | As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.                                                           |      8        |      High      |
 | US 01.01.02     | As an organizer, I want the option to reuse an existing QR code for attendee check-ins.                                                                        |      5        |      Medium      |
 | US 01.02.01     | As an organizer, I want to view the list of attendees who have checked in to my event.                                                                         |      2        |      Low      |
