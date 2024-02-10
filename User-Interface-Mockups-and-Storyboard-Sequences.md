@@ -1,0 +1,1 @@
+Here is the diagram of the layout of our main user interface and major dialogs, with comments describing the important elements. We also have the diagram storyboard sequences of our application in use, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. The diagrams reference the relevant requirements.
