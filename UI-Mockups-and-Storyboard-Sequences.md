@@ -2,4 +2,4 @@ Here is the diagram of the layout of our main user interface and major dialogs, 
 
 Also found [here](https://github.com/CMPUT301W24T36/QuickScanR/blob/main/images/UI_Mockups_and_Storyboard_Sequences.png) if you need to zoom in more.
 
-![](https://github.com/CMPUT301W24T36/QuickScanR/blob/main/images/UI_Mockups_and_Storyboard_Sequences.png)
+![](https://github.com/CMPUT301W24T36/QuickScanR/blob/main/images/UI%20Mockups%20and%20Storyboard%20Sequences.png)
