@@ -9,10 +9,11 @@ Here is a record of each member's contributions.
 | 2024-02-24 | Tammy updated navigation for attendees and organizers <br /> Ann finished assigned designing tasks <br /> Navika finished assigned designing tasks |
 | 2024-02-26 | Tammy is working on add event functionality <br /> Paul assigned attendee and organizer event list functionality <br /> Michael assigned generating promotion QR code |
 | 2024-02-27 | Paul finished attendee and organizer event list functionality |
+| 2024-02-28 | Tammy finished assigned add event functionality |
 | 2024-02-29 |  Elykah assigned milestones functionality <br /> Navika assigned admin browse events and profiles, and manage events and profiles functionality <br /> Tammy assigned edit profile page and making app not require login |
 | 2024-03-01 | Michael assigned event dashboard functionality <br /> Ann assigned checked-in attendee list functionality |
-| 2024-03-04 | Elykah assigned announcement functionality <br /> Paul working on an image handler |
-| 2024-03-05 | Tammy finished no login required |
-| 2024-03-06 | Tammy assigned navigation tests <br /> Elykah, Navika, and Ann assigned UML diagram and updates to UI mockups and storyboards |
-| 2024-03-07 | Paul assigned QR scanning <br /> Ann finished checked-in attendees list functionality, is working on live attendance <br /> Elykah added comments/documentation to code base and is working on connecting live attendance with milestones |
-| 2024-03-08 | Navika updated CRC cards and UML <br /> Paul updated UI mockups and storyboards |
+| 2024-03-04 | Elykah assigned announcement functionality <br /> Paul working on an image handler <br /> Elykah finished assigned milestones functionality |
+| 2024-03-05 | Tammy finished assigned edit profile page and making app not require login |
+| 2024-03-06 | Tammy assigned navigation tests <br /> Elykah, Navika, and Ann assigned UML diagram and updates to UI mockups and storyboards <br /> Michael finished assigned event dashboard functionality and check in QR code generation |
+| 2024-03-07 | Paul assigned QR scanning <br /> Ann finished checked-in attendees list functionality, is working on live attendance <br /> Elykah added comments/documentation to code base and is working on connecting live attendance with milestones <br /> Navika finished assigned admin browse events and profiles, and manage events and profiles functionality |
+| 2024-03-08 | Navika updated CRC cards and UML <br /> Paul updated UI mockups and storyboards <br /> Michael finished assigned generating promotion QR code |
