@@ -1,0 +1,1 @@
+The generated javadocs file can be found [here](https://github.com/CMPUT301W24T36/QuickScanR/tree/main/javadocs), in the main folder of the QuickScanR file.
