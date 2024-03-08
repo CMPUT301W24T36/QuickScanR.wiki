@@ -1,0 +1,5 @@
+Here is a record of each member's contributions.
+
+| Date       | Contributions |
+|------------|---------------|
+| 2024-02-20 | Designing Pages\Tammy finished user home page, organizer home page\Paul assigned add event, event details, event dashboard\Michael assigned checked-in users list, organizer event list, attendee event list\Elykah assigned check-in QR code, promotion QR code, QR scanning page\Navika assigned profile page, admin browse events, admin browse profiles\Ann assigned manage event, manage profile              |
