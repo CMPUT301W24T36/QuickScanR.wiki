@@ -13,6 +13,9 @@ Here is the backlog of the product's requirements. For each user story, there is
 | US 01.07.01*     | As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app.          |      8        |      High      |
 | US 01.08.01     | As an organizer, I want to see on a map where users are checking in from.                                                                                        |      9        |      High      |
 | US 01.09.01*     | As an organizer, I want to see how many times an attendee has checked into an event.                                                                             |      1        |      Low      |
+| US 01.10.01 | As an organizer, I want to see who is signed up to attend my event. | 3 | Low |
+| US 01.11.01 | As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event. | 4 | Low |
+
 
 # Attendee
 | User Story       | Description                                                                                                                                                      | Story Points | Risk Level |
@@ -25,6 +28,9 @@ Here is the backlog of the product's requirements. For each user story, there is
 | US 02.04.01*     | As an attendee, I want to view event details and announcements within the app.                                                                                   |      3        |      Low      |
 | US 02.05.01     | As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.                      |       4       |      Medium      |
 | US 02.06.01*     | As an attendee, I do not want to log in to the app. No username, no password.                                                                                    |      7        |      High      |
+| US 02.07.01 | As an attendee, I want to sign up to attend an event from the event details (as in I promise to go). | 5 | Medium |
+| US 02.08.01 | As an attendee, I want to browse event posters/event details of other events. | 1 | Low |
+| US 02.09.01 | As an attendee, I want to know what events I signed up for currently and in and in the future. | 4 | Medium |
 
 # Both
 | User Story       | Description                                                                                                                                          | Story Points | Risk Level |
