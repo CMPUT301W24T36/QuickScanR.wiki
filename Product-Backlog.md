@@ -30,7 +30,7 @@ Here is the backlog of the product's requirements. For each user story, there is
 | US 02.06.01*     | As an attendee, I do not want to log in to the app. No username, no password.                                                                                    |      7        |      High      |
 | US 02.07.01 | As an attendee, I want to sign up to attend an event from the event details (as in I promise to go). | 5 | Medium |
 | US 02.08.01 | As an attendee, I want to browse event posters/event details of other events. | 1 | Low |
-| US 02.09.01 | As an attendee, I want to know what events I signed up for currently and in and in the future. | 4 | Medium |
+| US 02.09.01 | As an attendee, I want to know what events I signed up for currently and in and in the future. | 5 | Medium |
 
 # Both
 | User Story       | Description                                                                                                                                          | Story Points | Risk Level |
