@@ -17,11 +17,11 @@ Here is a record of each member's contributions.
 | 2024-03-06 | Tammy assigned navigation tests <br /> Elykah, Navika, and Ann assigned UML diagram and updates to UI mockups and storyboards <br /> Michael finished assigned event dashboard functionality and check in QR code generation |
 | 2024-03-07 | Paul assigned QR scanning <br /> Ann finished checked-in attendees list functionality, is working on live attendance <br /> Elykah added comments/documentation to code base and is working on connecting live attendance with milestones <br /> Navika finished assigned admin browse events and profiles, and manage events and profiles functionality |
 | 2024-03-08 | Navika updated CRC cards and UML <br /> Paul updated UI mockups and storyboards <br /> Michael finished assigned generating promotion QR code <br /> Ann and Elykah finished live attendance with milestones <br /> Tammy finished navigation tests |
-| 2024-03-12 | Michael assigned reusable check-in QR codes and sharing QR codes <br /> Tammy assigned geolocation tracking <br /> Elykah assigned attendee receive notifications and organizer send notifications <br /> Ann assigned profile picture generation <br /> Paul assigned adding profile picture, removing profile picture, and event poster upload <br /> Navika assigned admin remove images and admin browse images |
+| 2024-03-12 | Michael assigned reusable check-in QR codes and sharing QR codes <br /> Tammy assigned geolocation tracking <br /> Elykah and Ann assigned attendee receive notifications and organizer send notifications <br /> Ann assigned profile picture generation <br /> Paul assigned adding profile picture, removing profile picture, and event poster upload <br /> Navika assigned admin remove images and admin browse images |
 | 2024-03-17 | Tammy finished geolocation tracking |
 | 2024-03-27 | Michael finished reusable check-in QR codes and sharing QR codes |
 | 2024-03-29 | Tammy finished organizer view sign ups and attendee event sign up <br /> Navika finished admin remove images and admin browse images |
 | 2024-04-01 | Ann finished profile picture generation <br /> Paul finished adding profile picture, removing profile picture, and event poster upload <br /> Tammy finished browse signed up events |
 | 2024-04-02 | Tammy finished optional attendee limit |
-| 2024-04-06 | Elykah finished attendee receive notifications and organizer send notifications |
+| 2024-04-06 | Elykah and Ann finished attendee receive notifications and organizer send notifications |
 | 2024-04-07 | Michael & Tammy finished user check-in location |
