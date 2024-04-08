@@ -1,4 +1,4 @@
-The generated javadocs file can be found [here](https://github.com/CMPUT301W24T36/QuickScanR/tree/main/javadocs), in the main folder of the QuickScanR file. 
+The generated javadocs file can be found [here](https://github.com/CMPUT301W24T36/QuickScanR/blob/main/javadocs%20part4.zip).
 
 Upon generation, it should look like the image below.
 
