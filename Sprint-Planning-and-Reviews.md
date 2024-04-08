@@ -23,5 +23,7 @@ Here is a record of each member's contributions.
 | 2024-03-29 | Tammy finished organizer view sign ups and attendee event sign up <br /> Navika finished admin remove images and admin browse images |
 | 2024-04-01 | Ann finished profile picture generation <br /> Paul finished adding profile picture, removing profile picture, and event poster upload <br /> Tammy finished browse signed up events |
 | 2024-04-02 | Tammy finished optional attendee limit |
-| 2024-04-06 | Elykah and Ann finished attendee receive notifications and organizer send notifications |
-| 2024-04-07 | Michael & Tammy finished user check-in location |
+| 2024-04-05 | Tammy assigned add event and sign up tests |
+| 2024-04-06 | Elykah and Ann finished attendee receive notifications and organizer send notifications, Paul assigned image tests, Elykah assigned announcement tests |
+| 2024-04-07 | Michael & Tammy finished user check-in location, Paul finished image tests |
+| 2024-04-08 | Tammy finished add event and sign up tests, Elykah finished announcement tests |
